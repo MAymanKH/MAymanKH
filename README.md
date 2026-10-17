@@ -38,7 +38,5 @@
 [![Git](https://img.shields.io/badge/GIT-f05539?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![Linux](https://img.shields.io/badge/linux-%23323330.svg?style=for-the-badge&logo=linux&logoColor=%23F7DF1E)](https://www.linux.org/)
 
-
 ## 📈 GitHub Activity
-
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MAymanKH&theme=github-compact)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+![GitHub Activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MAymanKH&theme=github_dark)
