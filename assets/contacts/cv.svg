@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18">
-  <rect width="18" height="18" rx="4" fill="#2b2440"/>
-  <path d="M5 3.5h5l3 3v8H5zm5 0v3h3M7 9h4m-4 2.5h4" fill="none" stroke="#f8c596" stroke-width="1.2" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="66" height="30" viewBox="0 0 66 30" role="img" aria-label="CV">
+  <rect x="0.5" y="0.5" width="65" height="29" rx="3" fill="#201a32" stroke="#77536e" stroke-width="1"/>
+  <line x1="2" y1="1.5" x2="64" y2="1.5" stroke="#a87d9a" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="5" y="5" width="20" height="20" rx="2" fill="#342845"/>
+  <g transform="translate(6, 6)">
+    <path d="M5 3.5h5l3 3v8H5zm5 0v3h3M7 9h4m-4 2.5h4" fill="none" stroke="#f8c596" stroke-width="1.3" stroke-linejoin="round"/>
+  </g>
+  <text x="44.5" y="19.5" text-anchor="middle" fill="#f6e7f0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="0.2">CV</text>
 </svg>
