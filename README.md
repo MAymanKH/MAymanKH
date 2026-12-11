@@ -29,6 +29,13 @@
 - 🤖 Running [AI bots](https://github.com/MAymanKH/ShinAI) with **300k+ interactions**
 - 🐧 I use Arch, BTW.
 
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/fastfetch.png">
+    <img src="assets/fastfetch.gif" width="456" alt="maymankh@archlinux fastfetch: Arch Linux x86_64, mohamedayman.net, Backend, Cloud, DevOps, Flutter, AI Engineering, uptime since 2021">
+  </picture>
+</p>
+
 <br clear="both">
 
 ## Tech stack
