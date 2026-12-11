@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="652" height="206" viewBox="0 0 652 206">
+  <title>Public GitHub contributions by month</title>
+  <rect x="1" y="1" width="650" height="204" fill="#171427" stroke="#77536e" stroke-width="2"/>
+  <g font-family="monospace" font-size="12" fill="#bfb0ee">
+    <text x="18" y="23" fill="#9decda" font-weight="bold" font-size="14">Monthly contributions</text>
+    <text x="631" y="23" text-anchor="end">Dec 2025 – Nov 2026</text>
+    <path d="M55 167H627" stroke="#473755"/>
+    <text x="43" y="171" text-anchor="end">0</text>
+    <path d="M55 135H627" stroke="#473755"/>
+    <text x="43" y="139" text-anchor="end">80</text>
+    <path d="M55 103H627" stroke="#473755"/>
+    <text x="43" y="107" text-anchor="end">160</text>
+    <path d="M55 71H627" stroke="#473755"/>
+    <text x="43" y="75" text-anchor="end">240</text>
+    <path d="M55 39H627" stroke="#473755"/>
+    <text x="43" y="43" text-anchor="end">320</text>
+    <polygon points="55,167 55,160 107,141 159,165 211,155 263,146 315,155 367,133 419,150 471,165 523,133 575,51 627,63 627,167" fill="#9decda" opacity=".1"/>
+    <polyline points="55,160 107,141 159,165 211,155 263,146 315,155 367,133 419,150 471,165 523,133 575,51 627,63" fill="none" stroke="#9decda" stroke-width="2.5"/>
+    <rect x="52" y="157" width="6" height="6" fill="#f5a9b8"/>
+    <text x="55" y="188" text-anchor="middle">Dec</text>
+    <rect x="104" y="138" width="6" height="6" fill="#f5a9b8"/>
+    <text x="107" y="188" text-anchor="middle">Jan</text>
+    <rect x="156" y="162" width="6" height="6" fill="#f5a9b8"/>
+    <text x="159" y="188" text-anchor="middle">Feb</text>
+    <rect x="208" y="152" width="6" height="6" fill="#f5a9b8"/>
+    <text x="211" y="188" text-anchor="middle">Mar</text>
+    <rect x="260" y="143" width="6" height="6" fill="#f5a9b8"/>
+    <text x="263" y="188" text-anchor="middle">Apr</text>
+    <rect x="312" y="152" width="6" height="6" fill="#f5a9b8"/>
+    <text x="315" y="188" text-anchor="middle">May</text>
+    <rect x="364" y="130" width="6" height="6" fill="#f5a9b8"/>
+    <text x="367" y="188" text-anchor="middle">Jun</text>
+    <rect x="416" y="147" width="6" height="6" fill="#f5a9b8"/>
+    <text x="419" y="188" text-anchor="middle">Jul</text>
+    <rect x="468" y="162" width="6" height="6" fill="#f5a9b8"/>
+    <text x="471" y="188" text-anchor="middle">Aug</text>
+    <rect x="520" y="130" width="6" height="6" fill="#f5a9b8"/>
+    <text x="523" y="188" text-anchor="middle">Sep</text>
+    <rect x="572" y="48" width="6" height="6" fill="#f5a9b8"/>
+    <text x="575" y="188" text-anchor="middle">Oct</text>
+    <rect x="624" y="60" width="6" height="6" fill="#f5a9b8"/>
+    <text x="627" y="188" text-anchor="middle">Nov</text>
+  </g>
+</svg>
