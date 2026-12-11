@@ -1,42 +1,56 @@
-<h1 align="center">Hi, I'm Mohamed</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/after-hours.png">
+    <img src="assets/after-hours.gif" width="720" alt="Pixel-art desk after dark, with maymankh@archlinux on a glowing CRT, city lights, and a steaming mug">
+  </picture>
+</p>
 
-<img align="right" src="https://user-images.githubusercontent.com/63050133/156676671-d5b2e362-97d4-4404-9447-dd71ddfea82f.gif" width="380">
+<h1 align="center">Hey, I'm Mohamed</h1>
 
-<div align="center">
+<p align="center">
+  Building <a href="https://unim.pro">Unim</a> as CTO and co-founder.<br>
+  Studying computer science at MUST.
+</p>
 
-  ### ***💫 ``self taught developer``*** 
-</div>
+<p align="center">Backend development · DevOps · Cloud infrastructure · Flutter · AI engineering</p>
 
-<div align="left">
-  
- - 📱 *Flutter Developer.*
+## What I've shipped
 
- - 🐍 *Python Enjoyer.*
+- Built and scaled applications with **50K+ installs**, including [Flexify](https://mohamedayman.net/project/flexify/) for wallpapers and widgets.
+- Built FastAPI backends that handled **1.4M+ requests in a single month**.
+- Developed AI bots with **300K+ interactions**, including [ShinAI](https://mohamedayman.net/project/shinai/) on Telegram, Discord, and WhatsApp.
 
- - ⭐ *Wannabe Software Engineer.*
+Vice leader at MUST CPC. Former CP coach and GDG on Campus instructor.
 
- - 🔷️ *I use Arch BTW.*
-</div>
+## Scoreboard
 
-<br>
+<p>
+  <img src="assets/scoreboard.png" width="490" alt="NASA Space Apps 2025, Global Nominee and top 10% worldwide. Digitopia 2025, second of 6,500+ teams. ECPC 2026, finalist and first at MUST. NASA Space Apps Cairo 2026, sole Pitch Award winner.">
+</p>
 
-## 🌐 Socials:
-<a href="mailto:mohamed.ayman.khodeir@gmail.com"><img src="https://img.shields.io/badge/Email-%231877F2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" width="80" style="border-radius:5%"/></a>
-<a href="https://linkedin.com/in/mohamed-ayman-khodeir"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin" width="85.5" style="border-radius:5%"/></a>
-<a href="https://t.me/MAymanKH"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" width="107" style="border-radius:5%"/></a>
-<br> <a href="https://discordapp.com/users/543172445155098624"><img src="https://dcbadge.limes.pink/api/shield/543172445155098624" alt="Discord" width="180" style="border-radius:5%"/></a>
+<img src="https://skillicons.dev/icons?i=python,flutter,dart,cpp,fastapi,postgres,sqlite,firebase,docker,linux,nginx,cloudflare,git&amp;perline=7" width="322" alt="Python, Flutter, Dart, C++, FastAPI, PostgreSQL, SQLite, Firebase, Docker, Linux, Nginx, Cloudflare, and Git">
 
-## 💻 Tech Stack:
-[![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)](https://flutter.dev/)
-[![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://www.python.org/)
-[![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
-<br>
-[![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)](https://firebase.google.com/)
-[![Docker](https://img.shields.io/badge/docker-257bd6?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)](https://www.cloudflare.com/)
-[![Git](https://img.shields.io/badge/GIT-f05539?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![Linux](https://img.shields.io/badge/linux-%23323330.svg?style=for-the-badge&logo=linux&logoColor=%23F7DF1E)](https://www.linux.org/)
+<details>
+<summary>GitHub activity</summary>
 
-## 📈 GitHub Activity
-![GitHub Activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MAymanKH&theme=github_dark)
+[![GitHub contribution activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MAymanKH&theme=github_dark)](https://github.com/MAymanKH?tab=overview)
+
+</details>
+
+## Find me
+
+<p>
+  <a href="https://mohamedayman.net"><img src="assets/contacts/website.svg" width="18" height="18" alt="">&nbsp;Website</a> ·
+  <a href="https://mohamedayman.net/cv"><img src="assets/contacts/cv.svg" width="18" height="18" alt="">&nbsp;CV</a> ·
+  <a href="https://linkedin.com/in/mohamed-ayman-khodeir"><img src="assets/contacts/linkedin.svg" width="18" height="18" alt="">&nbsp;LinkedIn</a><br>
+  <a href="mailto:mohamed.ayman.khodeir@gmail.com"><img src="assets/contacts/email.svg" width="18" height="18" alt="">&nbsp;Email</a> ·
+  <a href="https://t.me/MAymanKH"><img src="assets/contacts/telegram.svg" width="18" height="18" alt="">&nbsp;Telegram</a> ·
+  <a href="https://discord.com/users/543172445155098624"><img src="assets/contacts/discord.svg" width="18" height="18" alt="">&nbsp;Discord</a>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/arch-prompt.png">
+    <img src="assets/arch-prompt.gif" width="320" alt="i use arch, btw">
+  </picture>
+</p>
