@@ -1,11 +1,9 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/after-hours.png">
-    <img src="assets/after-hours.gif" width="720" alt="Pixel-art desk after dark, with maymankh@archlinux on a glowing CRT, city lights, and a steaming mug">
+    <img src="assets/after-hours.gif" width="100%" alt="Pixel-art desk after dark, with maymankh@archlinux on a glowing CRT, city lights, and a steaming mug">
   </picture>
 </p>
-
-<h1 align="center">hey, i'm mohamed</h1>
 
 <p align="center">
   <a href="https://mohamedayman.net"><img src="assets/contacts/website.svg" height="30" alt="Website"></a>&nbsp;
@@ -16,62 +14,35 @@
   <a href="https://discord.com/users/543172445155098624"><img src="assets/contacts/discord.svg" height="30" alt="Discord"></a>
 </p>
 
-<br>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/coder.png">
+  <img align="right" src="assets/coder.gif" width="34%" alt="Developer coding at a three-monitor desk in twilight purple and mint">
+</picture>
 
-<img align="right" src="assets/fastfetch.svg" width="360" alt="maymankh@archlinux fastfetch card">
+<p>
+  <img src="assets/hello.svg" width="320" alt="hey, i'm mohamed">
+</p>
 
-```diff
-- normal cs student
-+ breaks arch at 2am, ships fastapi by 3am
-```
-
-- Arch Linux enjoyer
-- Maintains [Flexify](https://github.com/MAymanKH/Flexify) & [Flexify-API](https://github.com/MAymanKH/Flexify-API)
-- Built [ShinAI](https://github.com/MAymanKH/ShinAI) for Telegram, Discord & WhatsApp
-- Voluntarily suffers in C++ competitive programming
-- Coaches CP @ MUST CPC · ex-GDG Instructor
-- Writes about [auth security](https://mohamedayman.net/blog/understanding-authentication-security/) when bored
+- 💻 CS student & wannabe software engineer
+- 📱 Building & scaling apps with **50k+ installs**
+- ⚙️ Backend & infra handling **1.4M+ API requests/mo**
+- 🤖 Running [AI bots](https://github.com/MAymanKH/ShinAI) with **300k+ interactions**
+- 🐧 I use Arch, BTW.
 
 <br clear="both">
 
+## Tech stack
+
 <p align="center">
-  <a href="https://github.com/MAymanKH/AgriLens"><img src="assets/trophy-agrilens.svg" width="49%" alt="NASA Space Apps Cairo 2026: Sole Pitch Award, AgriLens"></a>
-  <a href="https://github.com/MAymanKH/ecpc-analytics"><img src="assets/trophy-ecpc.svg" width="49%" alt="ECPC Finals 2026: Finalist, #1 at MUST"></a>
-  <a href="https://github.com/MAymanKH/AthrPlatform"><img src="assets/trophy-athr.svg" width="49%" alt="Digitopia 2025: 2nd of 6,500+ teams, Athr"></a>
-  <a href="https://github.com/MAymanKH/AstroLens"><img src="assets/trophy-astrolens.svg" width="49%" alt="NASA Space Apps 2025: Global Nominee, Astro Lens"></a>
+  <img src="assets/stack.svg" width="652" alt="Python, Dart, C++, Bash, FastAPI, Flutter, PostgreSQL, SQLite, Firebase, Docker, Linux, Nginx, Cloudflare, OCI and Git">
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/MAymanKH#contributions"><img src="assets/activity.svg" width="652" alt="Monthly GitHub contributions over the last 12 complete months"></a>
 </p>
 
 <p align="center">
-  <sub>across projects so far: 50K+ app installs · 1.4M+ peak monthly API reqs · 300K+ AI bot interactions</sub>
-</p>
-
-<div align="center">
-  <details>
-    <summary><code>$ sudo pacman -Syu --more</code></summary>
-
-<br>
-
-<img src="assets/stack.svg" width="652" alt="Tech stack">
-
-<br><br>
-
-<sub>
-  Open source &amp; client work:
-  <a href="https://github.com/MAymanKH/YouTube-Downloader">YouTube-Downloader</a> ·
-  <a href="https://github.com/MAymanKH/ShinobiBot">ShinobiBot</a> ·
-  <a href="https://github.com/MAymanKH/HadithSearcher">HadithSearcher</a> ·
-  <a href="https://github.com/MAymanKH/Bridger">Bridger</a> ·
-  <a href="https://mohamedayman.net/project/akhbar-elyom-academy/">Akhbar Elyom Academy</a>
-</sub>
-
-  </details>
-</div>
-
-<br>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/arch-prompt.png">
-    <img src="assets/arch-prompt.gif" width="260" alt="i use arch, btw">
-  </picture>
+  <a href="https://github.com/MAymanKH?tab=overview"><img src="https://streak-stats.demolab.com?user=MAymanKH&amp;hide_current_streak=true&amp;background=171427&amp;border=77536E&amp;stroke=77536E&amp;sideNums=9DECDA&amp;sideLabels=F5A9B8&amp;dates=BFB0EE&amp;border_radius=0&amp;card_width=652&amp;disable_animations=true" width="652" alt="MAymanKH's total GitHub contributions and longest streak"></a>
 </p>
