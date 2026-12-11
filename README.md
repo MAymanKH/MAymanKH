@@ -14,14 +14,14 @@
   <a href="https://discord.com/users/543172445155098624"><img src="assets/contacts/discord.svg" height="30" alt="Discord"></a>
 </p>
 
+<p align="center">
+  <img src="assets/hello.svg" width="332" alt="hey, i'm mohamed">
+</p>
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/coder.png">
-  <img align="right" src="assets/coder.gif" width="34%" alt="Developer coding at a three-monitor desk in twilight purple and mint">
+  <img align="right" src="assets/coder.gif" width="38%" alt="Developer coding at a three-monitor desk in twilight purple and mint">
 </picture>
-
-<p>
-  <img src="assets/hello.svg" width="320" alt="hey, i'm mohamed">
-</p>
 
 - 💻 CS student & wannabe software engineer
 - 📱 Building & scaling apps with **50k+ installs**
