@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="76" viewBox="0 0 420 76" role="img" aria-label="Digitopia: 2nd / 6,500+ teams · Athr">
+  <g shape-rendering="crispEdges">
+    <rect x="0" y="0" width="420" height="76" fill="#77536e"/>
+    <rect x="2" y="2" width="416" height="72" fill="#171427"/>
+    <rect x="2" y="2" width="416" height="2" fill="#a87d9a" fill-opacity="0.6"/>
+    <rect x="10" y="10" width="400" height="56" fill="#241e38"/>
+    <rect x="10" y="10" width="4" height="56" fill="#f8c596"/>
+    <rect x="360" y="18" width="40" height="22" fill="#342845"/>
+  </g>
+  <text x="28" y="34" fill="#f6e7f0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14.5" font-weight="700">Digitopia</text>
+  <text x="380" y="33" text-anchor="middle" fill="#f8c596" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">&#x27;25</text>
+  <text x="28" y="54" fill="#f8c596" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">2nd / 6,500+ teams · Athr</text>
+</svg>

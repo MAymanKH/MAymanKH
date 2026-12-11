@@ -5,11 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">Hey, I'm Mohamed</h1>
-
-<p align="center">
-  Software developer working across backend, DevOps, cloud, mobile, and AI engineering.
-</p>
+<h1 align="center">hey, i'm mohamed</h1>
 
 <p align="center">
   <a href="https://mohamedayman.net"><img src="assets/contacts/website.svg" height="30" alt="Website"></a>&nbsp;
@@ -20,37 +16,62 @@
   <a href="https://discord.com/users/543172445155098624"><img src="assets/contacts/discord.svg" height="30" alt="Discord"></a>
 </p>
 
-## What I've shipped
+<br>
 
-- **50K+ installs** across consumer and utility apps scaled in production.
-- **1.4M+ requests in a single month** handled by backend APIs and cloud infrastructure.
-- **300K+ interactions** on AI bots running across messaging platforms.
+<img align="right" src="assets/fastfetch.svg" width="360" alt="maymankh@archlinux fastfetch card">
 
-## Stack
+```diff
+- normal cs student
++ breaks arch at 2am, ships fastapi by 3am
+```
 
-<p align="center">
-  <img src="assets/stack.svg" width="652" alt="Languages: Python, Dart, C++. Frameworks and Data: FastAPI, Flutter, PostgreSQL, SQLite, Firebase. Infra and Ops: Docker, Linux, Nginx, Cloudflare, OCI, Git.">
-</p>
+- Arch Linux enjoyer
+- Maintains [Flexify](https://github.com/MAymanKH/Flexify) & [Flexify-API](https://github.com/MAymanKH/Flexify-API)
+- Built [ShinAI](https://github.com/MAymanKH/ShinAI) for Telegram, Discord & WhatsApp
+- Voluntarily suffers in C++ competitive programming
+- Coaches CP @ MUST CPC · ex-GDG Instructor
+- Writes about [auth security](https://mohamedayman.net/blog/understanding-authentication-security/) when bored
 
-## Scoreboard
-
-<p align="center">
-  <img src="assets/scoreboard.png" width="652" alt="NASA Space Apps 2025, Global Nominee and top 10% worldwide. Digitopia 2025, second of 6,500+ teams. ECPC 2026, finalist and first at MUST. NASA Space Apps Cairo 2026, sole Pitch Award winner.">
-</p>
-
-## Activity
+<br clear="both">
 
 <p align="center">
-  <a href="https://github.com/MAymanKH?tab=overview">
-    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MAymanKH&amp;bg_color=171427&amp;color=f6e7f0&amp;line=9decda&amp;point=f8c596&amp;area=true&amp;area_color=bfb0ee&amp;border_color=77536e&amp;radius=0&amp;custom_title=Last%2030%20Days" width="652" alt="GitHub contribution activity graph">
-  </a>
+  <a href="https://github.com/MAymanKH/AgriLens"><img src="assets/trophy-agrilens.svg" width="49%" alt="NASA Space Apps Cairo 2026: Sole Pitch Award, AgriLens"></a>
+  <a href="https://github.com/MAymanKH/ecpc-analytics"><img src="assets/trophy-ecpc.svg" width="49%" alt="ECPC Finals 2026: Finalist, #1 at MUST"></a>
+  <a href="https://github.com/MAymanKH/AthrPlatform"><img src="assets/trophy-athr.svg" width="49%" alt="Digitopia 2025: 2nd of 6,500+ teams, Athr"></a>
+  <a href="https://github.com/MAymanKH/AstroLens"><img src="assets/trophy-astrolens.svg" width="49%" alt="NASA Space Apps 2025: Global Nominee, Astro Lens"></a>
 </p>
+
+<p align="center">
+  <sub>across projects so far: 50K+ app installs · 1.4M+ peak monthly API reqs · 300K+ AI bot interactions</sub>
+</p>
+
+<div align="center">
+  <details>
+    <summary><code>$ sudo pacman -Syu --more</code></summary>
+
+<br>
+
+<img src="assets/stack.svg" width="652" alt="Tech stack">
+
+<br><br>
+
+<sub>
+  Open source &amp; client work:
+  <a href="https://github.com/MAymanKH/YouTube-Downloader">YouTube-Downloader</a> ·
+  <a href="https://github.com/MAymanKH/ShinobiBot">ShinobiBot</a> ·
+  <a href="https://github.com/MAymanKH/HadithSearcher">HadithSearcher</a> ·
+  <a href="https://github.com/MAymanKH/Bridger">Bridger</a> ·
+  <a href="https://mohamedayman.net/project/akhbar-elyom-academy/">Akhbar Elyom Academy</a>
+</sub>
+
+  </details>
+</div>
 
 <br>
 
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/arch-prompt.png">
-    <img src="assets/arch-prompt.gif" width="320" alt="i use arch, btw">
+    <img src="assets/arch-prompt.gif" width="260" alt="i use arch, btw">
   </picture>
 </p>
