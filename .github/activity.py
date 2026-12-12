@@ -40,12 +40,12 @@ while day < stop:
     months[month] = months.get(month, 0) + days.get(day, 0)
     day += timedelta(days=1)
 
-W, H = 848, 164
-DIV_X = 196
-X0, X_STEP = 254, 51
+W, H = 640, 174
+DIV_X = 166
+X0, X_STEP = 220, 36
 X_END = X0 + 11 * X_STEP
-BASE_Y = 132
-STEP_Y = 22
+BASE_Y = 140
+STEP_Y = 23
 
 totals = list(months.values())
 step = max(10, ((max(totals) + 39) // 40) * 10)
@@ -57,29 +57,29 @@ svg = [
     f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="GitHub activity ({date_range}): {total_contributions:,} total contributions since {first_active:%b %Y}">',
     '  <title>Public GitHub activity</title>',
     f'  <rect x="1" y="1" width="{W-2}" height="{H-2}" fill="#171427" stroke="#77536e" stroke-width="2"/>',
-    f'  <line x1="{DIV_X}" y1="18" x2="{DIV_X}" y2="{H-18}" stroke="#342845" stroke-width="1"/>',
+    f'  <line x1="{DIV_X}" y1="16" x2="{DIV_X}" y2="{H-16}" stroke="#342845" stroke-width="1"/>',
     f'  <g font-family="{FONT}" text-anchor="middle">',
-    f'    <text x="{DIV_X//2}" y="76" fill="#9decda" font-size="26" font-weight="700">{total_contributions:,}</text>',
-    f'    <text x="{DIV_X//2}" y="96" fill="#f5a9b8" font-size="11.5">Total Contributions</text>',
-    f'    <text x="{DIV_X//2}" y="112" fill="#bfb0ee" font-size="10.5">{first_active:%b %Y} – Present</text>',
+    f'    <text x="{DIV_X//2}" y="78" fill="#9decda" font-size="25" font-weight="700">{total_contributions:,}</text>',
+    f'    <text x="{DIV_X//2}" y="98" fill="#f5a9b8" font-size="11.5">Total Contributions</text>',
+    f'    <text x="{DIV_X//2}" y="114" fill="#bfb0ee" font-size="10.5">{first_active:%b %Y} – Present</text>',
     '  </g>',
     f'  <g font-family="{FONT}" font-size="11" fill="#bfb0ee">',
-    f'    <text x="218" y="25" fill="#9decda" font-weight="700" font-size="13">Monthly contributions</text>',
-    f'    <text x="{W-24}" y="25" text-anchor="end">{date_range}</text>',
+    f'    <text x="184" y="26" fill="#9decda" font-weight="700" font-size="13">Monthly contributions</text>',
+    f'    <text x="{W-18}" y="26" text-anchor="end" font-size="11">{date_range}</text>',
 ]
 
 for i in range(5):
     y = BASE_Y - i * STEP_Y
     stroke = "#473755" if i == 0 else "#2d2340"
-    svg.append(f'    <path d="M248 {y}H{W-24}" stroke="{stroke}"/>')
-    svg.append(f'    <text x="240" y="{y + 3.5}" text-anchor="end" font-size="10.5">{i * step}</text>')
+    svg.append(f'    <path d="M214 {y}H{W-18}" stroke="{stroke}"/>')
+    svg.append(f'    <text x="208" y="{y + 4}" text-anchor="end" font-size="10.5">{i * step}</text>')
 
 svg.append(f'    <polygon points="{X0},{BASE_Y} {line} {X_END},{BASE_Y}" fill="#9decda" opacity=".1"/>')
 svg.append(f'    <polyline points="{line}" fill="none" stroke="#9decda" stroke-width="2.2"/>')
 
 for month, (x, y) in zip(months, points):
     svg.append(f'    <rect x="{x - 3}" y="{y - 3}" width="6" height="6" fill="#f5a9b8"/>')
-    svg.append(f'    <text x="{x}" y="150" text-anchor="middle" font-size="10.5">{month:%b}</text>')
+    svg.append(f'    <text x="{x}" y="159" text-anchor="middle" font-size="10.5">{month:%b}</text>')
 
 svg.append('  </g>\n</svg>\n')
 Path("assets/activity.svg").write_text("\n".join(svg))
