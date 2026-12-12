@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="28" viewBox="0 0 152 28" role="img" aria-label="Frameworks &amp; Data">
+  <style>
+    .c { fill: #9a5f2b; }
+    @media (prefers-color-scheme: dark) {
+      .c { fill: #f8c596; }
+    }
+  </style>
+  <rect x="0" y="6" width="3" height="16" class="c"/>
+  <text x="11" y="18" class="c" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">Frameworks &amp; Data</text>
+</svg>

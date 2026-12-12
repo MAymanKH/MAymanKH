@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="30" viewBox="0 0 848 30" role="img" aria-label="GitHub activity">
+  <style>
+    .t { fill: #24292f; }
+    .rule { fill: #d0d7de; }
+    .acc { fill: #77536e; }
+    @media (prefers-color-scheme: dark) {
+      .t { fill: #e6edf3; }
+      .rule { fill: #342845; }
+      .acc { fill: #77536e; }
+    }
+  </style>
+  <text x="0" y="18" class="t" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700">GitHub activity</text>
+  <rect x="0" y="27" width="848" height="1" class="rule"/>
+  <rect x="0" y="27" width="36" height="1" class="acc"/>
+</svg>

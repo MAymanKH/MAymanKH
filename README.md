@@ -38,18 +38,41 @@
 
 <br clear="both">
 
-## Tech stack
-
-<p align="center">
-  <img src="assets/stack.svg" width="652" alt="Python, Dart, C++, Bash, FastAPI, Flutter, PostgreSQL, SQLite, Firebase, Docker, Linux, Nginx, Cloudflare, OCI and Git">
+<p>
+  <img src="assets/heading-stack.svg" width="100%" alt="Tech stack">
 </p>
 
-## GitHub activity
+<p>
+  <img src="assets/cat-languages.svg" height="28" alt="Languages">
+  <img src="https://img.shields.io/badge/Python-241e38?style=for-the-badge&logo=python&logoColor=9decda" alt="Python">
+  <img src="https://img.shields.io/badge/Dart-241e38?style=for-the-badge&logo=dart&logoColor=9decda" alt="Dart">
+  <img src="https://img.shields.io/badge/C%2B%2B-241e38?style=for-the-badge&logo=cplusplus&logoColor=9decda" alt="C++">
+  <img src="https://img.shields.io/badge/Bash-241e38?style=for-the-badge&logo=gnubash&logoColor=9decda" alt="Bash">
+</p>
 
-<p align="center">
-  <a href="https://github.com/MAymanKH#contributions"><img src="assets/activity.svg" width="652" alt="Monthly GitHub contributions over the last 12 complete months"></a>
+<p>
+  <img src="assets/cat-frameworks.svg" height="28" alt="Frameworks and Data">
+  <img src="https://img.shields.io/badge/FastAPI-241e38?style=for-the-badge&logo=fastapi&logoColor=f8c596" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Flutter-241e38?style=for-the-badge&logo=flutter&logoColor=f8c596" alt="Flutter">
+  <img src="https://img.shields.io/badge/PostgreSQL-241e38?style=for-the-badge&logo=postgresql&logoColor=f8c596" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/SQLite-241e38?style=for-the-badge&logo=sqlite&logoColor=f8c596" alt="SQLite">
+  <img src="https://img.shields.io/badge/Firebase-241e38?style=for-the-badge&logo=firebase&logoColor=f8c596" alt="Firebase">
+</p>
+
+<p>
+  <img src="assets/cat-infra.svg" height="28" alt="Infra and Ops">
+  <img src="https://img.shields.io/badge/Docker-241e38?style=for-the-badge&logo=docker&logoColor=bfb0ee" alt="Docker">
+  <img src="https://img.shields.io/badge/Linux-241e38?style=for-the-badge&logo=linux&logoColor=bfb0ee" alt="Linux">
+  <img src="https://img.shields.io/badge/Nginx-241e38?style=for-the-badge&logo=nginx&logoColor=bfb0ee" alt="Nginx">
+  <img src="https://img.shields.io/badge/Cloudflare-241e38?style=for-the-badge&logo=cloudflare&logoColor=bfb0ee" alt="Cloudflare">
+  <img src="https://img.shields.io/badge/OCI-241e38?style=for-the-badge&logo=icloud&logoColor=bfb0ee" alt="OCI">
+  <img src="https://img.shields.io/badge/Git-241e38?style=for-the-badge&logo=git&logoColor=bfb0ee" alt="Git">
+</p>
+
+<p>
+  <img src="assets/heading-activity.svg" width="100%" alt="GitHub activity">
 </p>
 
 <p align="center">
-  <a href="https://github.com/MAymanKH?tab=overview"><img src="https://streak-stats.demolab.com?user=MAymanKH&amp;hide_current_streak=true&amp;background=171427&amp;border=77536E&amp;stroke=77536E&amp;sideNums=9DECDA&amp;sideLabels=F5A9B8&amp;dates=BFB0EE&amp;border_radius=0&amp;card_width=652&amp;disable_animations=true" width="652" alt="MAymanKH's total GitHub contributions and longest streak"></a>
+  <a href="https://github.com/MAymanKH#contributions"><img src="assets/activity.svg" width="100%" alt="Monthly GitHub contributions over the last 12 complete months and total contributions"></a>
 </p>

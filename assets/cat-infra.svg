@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="28" viewBox="0 0 152 28" role="img" aria-label="Infra &amp; Ops">
+  <style>
+    .c { fill: #5a468c; }
+    @media (prefers-color-scheme: dark) {
+      .c { fill: #bfb0ee; }
+    }
+  </style>
+  <rect x="0" y="6" width="3" height="16" class="c"/>
+  <text x="11" y="18" class="c" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">Infra &amp; Ops</text>
+</svg>
