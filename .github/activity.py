@@ -27,7 +27,12 @@ start = stop.replace(year=stop.year - 1)
 
 days = {}
 for year in range(min(START_YEAR, start.year), today.year + 1):
-    days.update(contributions(year))
+    calendar = contributions(year)
+    last_day = min(today - timedelta(days=1), date(year, 12, 31))
+    expected = (last_day - date(year, 1, 1)).days + 1
+    if sum(d.year == year and d <= last_day for d in calendar) != expected:
+        raise ValueError(f"Incomplete GitHub contribution calendar for {year}")
+    days.update(calendar)
 
 total_contributions = sum(days.values())
 active_days = [d for d, count in days.items() if count > 0]
@@ -37,7 +42,7 @@ months = {}
 day = start
 while day < stop:
     month = day.replace(day=1)
-    months[month] = months.get(month, 0) + days.get(day, 0)
+    months[month] = months.get(month, 0) + days[day]
     day += timedelta(days=1)
 
 W, H = 640, 174
@@ -60,8 +65,8 @@ svg = [
     f'  <line x1="{DIV_X}" y1="16" x2="{DIV_X}" y2="{H-16}" stroke="#342845" stroke-width="1"/>',
     f'  <g font-family="{FONT}" text-anchor="middle">',
     f'    <text x="{DIV_X//2}" y="78" fill="#9decda" font-size="25" font-weight="700">{total_contributions:,}</text>',
-    f'    <text x="{DIV_X//2}" y="98" fill="#f5a9b8" font-size="11.5">Total Contributions</text>',
-    f'    <text x="{DIV_X//2}" y="114" fill="#bfb0ee" font-size="10.5">{first_active:%b %Y} – Present</text>',
+    f'    <text x="{DIV_X//2}" y="98" fill="#f5a9b8" font-size="11.5">Total contributions</text>',
+    f'    <text x="{DIV_X//2}" y="114" fill="#bfb0ee" font-size="10.5">{first_active:%b %Y} – {today:%b %Y}</text>',
     '  </g>',
     f'  <g font-family="{FONT}" font-size="11" fill="#bfb0ee">',
     f'    <text x="184" y="26" fill="#9decda" font-weight="700" font-size="13">Monthly contributions</text>',
@@ -77,7 +82,8 @@ for i in range(5):
 svg.append(f'    <polygon points="{X0},{BASE_Y} {line} {X_END},{BASE_Y}" fill="#9decda" opacity=".1"/>')
 svg.append(f'    <polyline points="{line}" fill="none" stroke="#9decda" stroke-width="2.2"/>')
 
-for month, (x, y) in zip(months, points):
+for (month, count), (x, y) in zip(months.items(), points):
+    svg.append(f'    <text x="{x}" y="{y - 11}" font-size="10" text-anchor="middle" fill="#e6edf3" stroke="#171427" stroke-width="3" paint-order="stroke">{count}</text>')
     svg.append(f'    <rect x="{x - 3}" y="{y - 3}" width="6" height="6" fill="#f5a9b8"/>')
     svg.append(f'    <text x="{x}" y="159" text-anchor="middle" font-size="10.5">{month:%b}</text>')
 
