@@ -1,20 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="152" viewBox="0 0 760 152" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="178" viewBox="-22 -16 792 178" role="img">
   <title>Tech stack</title>
   <style>
-    .name { fill: #24292f; font: 15px system-ui, sans-serif }
+    .name { fill: #e6edf3; font: 15px system-ui, sans-serif }
     .branch { font: bold 15px ui-monospace, "Liberation Mono", monospace }
-    .root { fill: #a53961 }
-    .languages { fill: #107364 }
-    .frameworks { fill: #944b10 }
-    .infra { fill: #6644a0 }
-    @media (prefers-color-scheme: dark) {
-      .name { fill: #e6edf3 }
-      .root { fill: #f5a9b8 }
-      .languages { fill: #9decda }
-      .frameworks { fill: #f8c596 }
-      .infra { fill: #bfb0ee }
-    }
+    .root { fill: #f5a9b8 }
+    .languages { fill: #9decda }
+    .frameworks { fill: #f8c596 }
+    .infra { fill: #bfb0ee }
   </style>
+  <rect x="-21" y="-15" width="790" height="176" fill="#171427" stroke="#77536e" stroke-width="2"/>
   <text x="0" y="16" class="branch root">~/stack</text>
   <path fill="none" stroke="#77536e" d="M7 22V133M7 45H26M7 89H26M7 133H26"/>
   <g class="languages">
