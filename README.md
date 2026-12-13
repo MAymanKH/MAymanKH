@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/after-hours.png">
-    <img src="assets/after-hours.gif" width="100%" alt="Pixel-art desk after dark, with maymankh@archlinux on a glowing CRT, city lights, and a steaming mug">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/after-hours-arch.png">
+    <img src="assets/after-hours-arch.gif" width="100%" alt="Pixel-art desk after dark, with maymankh@archlinux on a glowing CRT, city lights, and a steaming mug">
   </picture>
 </p>
 
@@ -31,8 +31,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/fastfetch.png">
-    <img src="assets/fastfetch.gif" width="496" alt="maymankh@archlinux fastfetch: Arch Linux x86_64, mohamedayman.net, Backend, Cloud, DevOps, Flutter, AI Engineering, uptime since 2021">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/fastfetch-arch.png">
+    <img src="assets/fastfetch-arch.gif" width="496" alt="maymankh@archlinux fastfetch: Arch Linux x86_64, mohamedayman.net, Backend, Cloud, DevOps, Flutter, AI Engineering, uptime since 2021">
   </picture><br clear="both">
 </p>
 
