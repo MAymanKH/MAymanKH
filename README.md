@@ -33,44 +33,42 @@
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/fastfetch.png">
     <img src="assets/fastfetch.gif" width="496" alt="maymankh@archlinux fastfetch: Arch Linux x86_64, mohamedayman.net, Backend, Cloud, DevOps, Flutter, AI Engineering, uptime since 2021">
-  </picture>
+  </picture><br clear="both">
 </p>
-
-<br clear="both">
 
 <p>
   <img src="assets/heading-stack.svg" height="28" alt="Tech stack">
 </p>
 
-<table>
+<table width="100%">
   <tr>
-    <td><img src="assets/bar-mint.svg" width="3" height="13" alt="">&nbsp;&nbsp;<b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-241e38?style=for-the-badge&logo=python&logoColor=9decda" height="29" alt="Python">
-      <img src="https://img.shields.io/badge/Dart-241e38?style=for-the-badge&logo=dart&logoColor=9decda" height="29" alt="Dart">
-      <img src="https://img.shields.io/badge/C%2B%2B-241e38?style=for-the-badge&logo=cplusplus&logoColor=9decda" height="29" alt="C++">
-      <img src="https://img.shields.io/badge/Bash-241e38?style=for-the-badge&logo=gnubash&logoColor=9decda" height="29" alt="Bash">
+    <td width="150"><img src="assets/bar-mint.svg" width="3" height="13" alt="">&nbsp;&nbsp;<b>Languages</b></td>
+    <td width="650">
+      <img src="https://img.shields.io/badge/Python-241e38?style=for-the-badge&logo=python&logoColor=9decda" height="28" alt="Python">
+      <img src="https://img.shields.io/badge/Dart-241e38?style=for-the-badge&logo=dart&logoColor=9decda" height="28" alt="Dart">
+      <img src="https://img.shields.io/badge/C%2B%2B-241e38?style=for-the-badge&logo=cplusplus&logoColor=9decda" height="28" alt="C++">
+      <img src="https://img.shields.io/badge/Bash-241e38?style=for-the-badge&logo=gnubash&logoColor=9decda" height="28" alt="Bash">
     </td>
   </tr>
   <tr>
     <td><img src="assets/bar-peach.svg" width="3" height="13" alt="">&nbsp;&nbsp;<b>Frameworks &amp; Data</b></td>
     <td>
-      <img src="https://img.shields.io/badge/FastAPI-241e38?style=for-the-badge&logo=fastapi&logoColor=f8c596" height="29" alt="FastAPI">
-      <img src="https://img.shields.io/badge/Flutter-241e38?style=for-the-badge&logo=flutter&logoColor=f8c596" height="29" alt="Flutter">
-      <img src="https://img.shields.io/badge/PostgreSQL-241e38?style=for-the-badge&logo=postgresql&logoColor=f8c596" height="29" alt="PostgreSQL">
-      <img src="https://img.shields.io/badge/SQLite-241e38?style=for-the-badge&logo=sqlite&logoColor=f8c596" height="29" alt="SQLite">
-      <img src="https://img.shields.io/badge/Firebase-241e38?style=for-the-badge&logo=firebase&logoColor=f8c596" height="29" alt="Firebase">
+      <img src="https://img.shields.io/badge/FastAPI-241e38?style=for-the-badge&logo=fastapi&logoColor=f8c596" height="28" alt="FastAPI">
+      <img src="https://img.shields.io/badge/Flutter-241e38?style=for-the-badge&logo=flutter&logoColor=f8c596" height="28" alt="Flutter">
+      <img src="https://img.shields.io/badge/PostgreSQL-241e38?style=for-the-badge&logo=postgresql&logoColor=f8c596" height="28" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/SQLite-241e38?style=for-the-badge&logo=sqlite&logoColor=f8c596" height="28" alt="SQLite">
+      <img src="https://img.shields.io/badge/Firebase-241e38?style=for-the-badge&logo=firebase&logoColor=f8c596" height="28" alt="Firebase">
     </td>
   </tr>
   <tr>
     <td><img src="assets/bar-lavender.svg" width="3" height="13" alt="">&nbsp;&nbsp;<b>Infra &amp; Ops</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Docker-241e38?style=for-the-badge&logo=docker&logoColor=bfb0ee" height="29" alt="Docker">
-      <img src="https://img.shields.io/badge/Linux-241e38?style=for-the-badge&logo=linux&logoColor=bfb0ee" height="29" alt="Linux">
-      <img src="https://img.shields.io/badge/Nginx-241e38?style=for-the-badge&logo=nginx&logoColor=bfb0ee" height="29" alt="Nginx">
-      <img src="https://img.shields.io/badge/Cloudflare-241e38?style=for-the-badge&logo=cloudflare&logoColor=bfb0ee" height="29" alt="Cloudflare">
-      <img src="https://img.shields.io/badge/Oracle_Cloud-241e38?style=for-the-badge" height="29" alt="Oracle Cloud Infrastructure">
-      <img src="https://img.shields.io/badge/Git-241e38?style=for-the-badge&logo=git&logoColor=bfb0ee" height="29" alt="Git">
+      <img src="https://img.shields.io/badge/Docker-241e38?style=for-the-badge&logo=docker&logoColor=bfb0ee" height="28" alt="Docker">
+      <img src="https://img.shields.io/badge/Linux-241e38?style=for-the-badge&logo=linux&logoColor=bfb0ee" height="28" alt="Linux">
+      <img src="https://img.shields.io/badge/Nginx-241e38?style=for-the-badge&logo=nginx&logoColor=bfb0ee" height="28" alt="Nginx">
+      <img src="https://img.shields.io/badge/Cloudflare-241e38?style=for-the-badge&logo=cloudflare&logoColor=bfb0ee" height="28" alt="Cloudflare">
+      <img src="assets/oracle-cloud.svg" height="28" alt="Oracle Cloud Infrastructure">
+      <img src="https://img.shields.io/badge/Git-241e38?style=for-the-badge&logo=git&logoColor=bfb0ee" height="28" alt="Git">
     </td>
   </tr>
 </table>
