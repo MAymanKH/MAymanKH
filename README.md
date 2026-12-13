@@ -23,10 +23,10 @@
   <img align="right" src="assets/coder.gif" width="38%" alt="Developer coding at a three-monitor desk in twilight purple and mint">
 </picture>
 
-- 💻 CS student building mobile apps and backend services
-- 📱 Apps with **50k+ installs**
-- ⚙️ APIs serving **1.4M+ requests per month**
-- 🤖 [AI bots](https://github.com/MAymanKH/ShinAI) with **300k+ interactions**
+- 💻 CS student & wannabe software engineer
+- 📱 Building & scaling apps with **50k+ installs**
+- ⚙️ Backend & infra handling **1.4M+ API requests/mo**
+- 🤖 Running [AI bots](https://github.com/MAymanKH/ShinAI) with **300k+ interactions**
 - 🐧 I use Arch, BTW.
 
 <p>
