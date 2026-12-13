@@ -37,7 +37,7 @@
 </p>
 
 <p>
-  <img src="assets/heading-stack.svg" height="38" alt="Tech stack">
+  <img src="assets/heading-stack.svg" height="48" alt="Tech stack">
 </p>
 
 <table width="100%">
@@ -74,7 +74,7 @@
 </table>
 
 <p>
-  <img src="assets/heading-activity.svg" height="38" alt="GitHub activity">
+  <img src="assets/heading-activity.svg" height="48" alt="GitHub activity">
 </p>
 
 <p align="center">
