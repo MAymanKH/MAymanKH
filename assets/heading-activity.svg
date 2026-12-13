@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="162" height="28" viewBox="0 0 162 28" role="img" aria-label="GitHub activity">
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="48" viewBox="0 0 272 48" role="img" aria-label="GitHub activity">
   <style>
     .t { fill: #24292f; }
     .acc { fill: #77536e; }
@@ -7,6 +7,6 @@
       .acc { fill: #77536e; }
     }
   </style>
-  <text x="0" y="18" class="t" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700">GitHub activity</text>
-  <rect x="0" y="24" width="32" height="2" class="acc"/>
+  <text x="0" y="31" class="t" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="700">GitHub activity</text>
+  <rect x="0" y="41" width="56" height="3" class="acc"/>
 </svg>
