@@ -42,7 +42,7 @@
 
 <p>
   <picture>
-    <source media="(max-width: 767px)" srcset="assets/stack-panel-mobile.svg">
+    <source media="(max-width: 767px)" srcset="assets/stack-panel-compact.svg">
     <img src="assets/stack-panel.svg" width="100%" alt="Languages: Python, Dart, C++, Bash. Frameworks and data: FastAPI, Flutter, PostgreSQL, SQLite, Firebase. Infrastructure and operations: Docker, Linux, Nginx, Cloudflare, Oracle Cloud Infrastructure (OCI), Git.">
   </picture>
 </p>
