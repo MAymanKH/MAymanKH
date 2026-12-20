@@ -32,7 +32,7 @@
 <p>
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/fastfetch-arch.png">
-    <img src="assets/fastfetch-arch.gif" width="496" alt="maymankh@archlinux fastfetch: Arch Linux x86_64, mohamedayman.net, Backend, Cloud, DevOps, Flutter, AI Engineering, uptime since 2021">
+    <img src="assets/fastfetch-arch.gif" width="496" alt="maymankh@archlinux fastfetch: Arch Linux x86_64, mohamedayman.net, Backend, DevOps, Cloud, Flutter, AI Engineering, uptime since 2021">
   </picture><br clear="both">
 </p>
 
