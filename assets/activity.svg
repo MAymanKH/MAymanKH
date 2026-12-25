@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="174" viewBox="0 0 640 174" role="img" aria-label="GitHub activity (Dec 2025 – Nov 2026): 3,029 total contributions since Jun 2021">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="174" viewBox="0 0 640 174" role="img" aria-label="GitHub activity (Dec 2025 – Nov 2026): 3,070 total contributions since Jun 2021">
   <title>Public GitHub activity</title>
   <rect x="1" y="1" width="638" height="172" fill="#171427" stroke="#77536e" stroke-width="2"/>
   <line x1="166" y1="16" x2="166" y2="158" stroke="#342845" stroke-width="1"/>
   <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" text-anchor="middle">
-    <text x="83" y="78" fill="#9decda" font-size="25" font-weight="700">3,029</text>
+    <text x="83" y="78" fill="#9decda" font-size="25" font-weight="700">3,070</text>
     <text x="83" y="98" fill="#f5a9b8" font-size="11.5">Total contributions</text>
     <text x="83" y="114" fill="#bfb0ee" font-size="10.5">Jun 2021 – Dec 2026</text>
   </g>
